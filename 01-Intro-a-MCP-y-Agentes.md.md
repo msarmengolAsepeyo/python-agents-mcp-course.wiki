@@ -12,10 +12,13 @@ MCP separa el "servidor de herramientas" del "agente que decide usarlas".
 | `llm.py` | Integración con OpenAI/Anthropic/Gemini |
 
 ## Cómo lo ejecuté
+
+\`\`\`bash
 cd 01-intro-to-mcp-agents/python-code
 pip install -r requirements.txt
 python server.py
 python agent.py "pregunta de ejemplo"
+\`\`\`
 
 ## Qué me costó entender
 (anota aquí lo que te resultó confuso)
